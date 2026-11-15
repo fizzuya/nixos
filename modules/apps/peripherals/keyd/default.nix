@@ -1,8 +1,5 @@
 { config, pkgs, ... }:
 
-
-
-
 let
     copilot = {
         main = {

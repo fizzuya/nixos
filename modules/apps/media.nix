@@ -26,7 +26,6 @@ in
                 obs-pipewire-audio-capture
             ];
         })
-        discord
     ];
 
     home-manager.users.${username} = {inputs, ...}:{

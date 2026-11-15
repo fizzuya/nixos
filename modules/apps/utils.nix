@@ -6,6 +6,7 @@
         ./vpns
         ./browser
         ./ai-slop
+        ./discord
     ];
 
 
