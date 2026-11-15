@@ -2,7 +2,7 @@
 
 {
     imports = [
-        ./ollama
+        # ./ollama
         ./claude
         ./opencode
         ./lmstudio
