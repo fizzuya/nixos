@@ -100,24 +100,12 @@
                     chaotic.nixosModules.nyx-overlay
                     chaotic.nixosModules.nyx-registry
 
+                    ./modules/management-hub.nix
+                    
                     # might eventually get redistributed to other places bit by bit, here for now
                     ./configuration.nix
                     ./hardware-configuration.nix
 
-                    # system things
-                    ./modules/system
-                    ./modules/desktop
-
-                    # "root" nix files that call other packages inside the "apps" folder
-                    ./modules/apps/gaming.nix
-                    ./modules/apps/utils.nix
-                    ./modules/apps/media.nix
-
-                    # is called from here bc of how important it is
-                    ./modules/apps/terminal
-
-                    # home manager in its own corner # tho theres really nothing going on in there tbh
-                    ./modules/home
                     home-manager.nixosModules.home-manager
                     {
                         home-manager.extraSpecialArgs = { inherit inputs; };

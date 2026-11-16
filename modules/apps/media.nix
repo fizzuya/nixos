@@ -1,7 +1,7 @@
 { config, pkgs, inputs, username, ... }:
 
 let
-    antra = import ./antra {inherit pkgs;};
+    antra = import ./appimages/antra {inherit pkgs;};
 in
 {
     environment.systemPackages = with pkgs; [

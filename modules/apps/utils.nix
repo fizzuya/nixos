@@ -1,16 +1,6 @@
 { config, pkgs, username, ... }:
 
 {
-    imports = [
-        ./peripherals
-        ./vpns
-        ./browser
-        ./ai-slop
-        ./discord
-    ];
-
-
-
     environment.systemPackages = with pkgs; [
         git
         home-manager

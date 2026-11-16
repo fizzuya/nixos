@@ -1,17 +1,9 @@
 { config, pkgs, ... }:
 
 let
-    llauncher-endfield = import ./llauncher-endfield {inherit pkgs;};
+    llauncher-endfield = import ./appimages/llauncher-endfield {inherit pkgs;};
 in
-
 {
-    imports = [
-        ./mangohud
-        ./steam
-        ./grimoire-deadlock
-        ./lutris
-    ];
-
     environment.systemPackages = with pkgs; [
         xivlauncher
         (pkgs.prismlauncher.override {
