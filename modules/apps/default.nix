@@ -18,7 +18,6 @@
         ./browser
         ./discord
         ./steam
-        ./peripherals
         ./vpns
         ./terminal # is going to be called from flake i think. maybe m-hub? adding it here with a comment so i dont forget whats up
     ];

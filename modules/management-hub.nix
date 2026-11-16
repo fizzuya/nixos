@@ -4,6 +4,7 @@
     imports = [
         ./system
         ./desktop
+        ./peripherals
 
         ./apps
 
