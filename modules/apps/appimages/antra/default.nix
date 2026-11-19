@@ -4,12 +4,12 @@ let
     fetchurl = pkgs.fetchurl;
     appimageTools = pkgs.appimageTools;
 
-    version = "1.1.8";
+    version = "2.0.0";
     pname = "antra";
 
     src = fetchurl {
         url = "https://github.com/anandprtp/Antra/releases/download/v${version}/Antra-Linux.AppImage";
-        hash = "sha256-g+x5ap/6nqdeVccdV1kz3kBg9y6fbplXIp+uBr75790=";
+        hash = "sha256-0Mgro92rmaFdOZ4sq58q8/SGUxPUAwIYDlpVoFnqSro=";
     };
 
     appimageContents = appimageTools.extract {inherit pname version src;};
