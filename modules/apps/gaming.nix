@@ -2,6 +2,7 @@
 
 let
     llauncher-endfield = import ./appimages/llauncher-endfield {inherit pkgs;};
+    bbport = import ./appimages/bbport {inherit pkgs;};
 in
 {
     environment.systemPackages = with pkgs; [
@@ -10,7 +11,9 @@ in
             jdks = [openjdk25 temurin-bin-21 temurin-bin-17 temurin-bin-8];
         })
         min-ed-launcher
+
         llauncher-endfield
+        bbport
 #         deadlock-mod-manager # these 2 break things bc no certain updates after upstream changes. dont use them anyway so whatever for now
 #         gale #
 
