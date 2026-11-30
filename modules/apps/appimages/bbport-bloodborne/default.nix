@@ -2,7 +2,7 @@
 
 let
   version = "0.7";
-  pname = "bbport";
+  pname = "bbport-bloodborne";
 
   src = pkgs.fetchurl {
     url = "https://github.com/deadinside28/bloodborne_pc/releases/download/${version}/Bloodborne-bbport-${version}-x86_64.AppImage";

@@ -2,7 +2,7 @@
 
 let
     llauncher-endfield = import ./appimages/llauncher-endfield {inherit pkgs;};
-    bbport = import ./appimages/bbport {inherit pkgs;};
+    bbport-bloodborne = import ./appimages/bbport-bloodborne {inherit pkgs;};
     hookshot = import ./appimages/hookshot {inherit pkgs;};
 in
 {
@@ -14,8 +14,8 @@ in
         min-ed-launcher
 
         llauncher-endfield
-        bbport
-        hookshot
+        bbport-bloodborne 
+        hookshot # for ocarina of time
         
 #         deadlock-mod-manager # these 2 break things bc no certain updates after upstream changes. dont use them anyway so whatever for now
 #         gale #
