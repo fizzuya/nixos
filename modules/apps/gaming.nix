@@ -3,6 +3,7 @@
 let
     llauncher-endfield = import ./appimages/llauncher-endfield {inherit pkgs;};
     bbport = import ./appimages/bbport {inherit pkgs;};
+    hookshot = import ./appimages/hookshot {inherit pkgs;};
 in
 {
     environment.systemPackages = with pkgs; [
@@ -14,6 +15,8 @@ in
 
         llauncher-endfield
         bbport
+        hookshot
+        
 #         deadlock-mod-manager # these 2 break things bc no certain updates after upstream changes. dont use them anyway so whatever for now
 #         gale #
 
