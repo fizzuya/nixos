@@ -2,7 +2,7 @@
 
 let
     llauncher-endfield = import ./appimages/llauncher-endfield {inherit pkgs;};
-    bbport-bloodborne = import ./appimages/bbport-bloodborne {inherit pkgs;};
+    # bbport-bloodborne = import ./appimages/bbport-bloodborne {inherit pkgs;};
     hookshot = import ./appimages/hookshot {inherit pkgs;};
     splatoon-spr-recomp = import ./appimages/splatoon-spr-recomp {inherit pkgs;};
 in
@@ -15,7 +15,7 @@ in
         min-ed-launcher
 
         llauncher-endfield
-        bbport-bloodborne 
+        # bbport-bloodborne 
         hookshot # for ocarina of time
         splatoon-spr-recomp
         libdecor # for splatoon
