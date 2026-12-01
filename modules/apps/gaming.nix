@@ -18,6 +18,7 @@ in
         bbport-bloodborne 
         hookshot # for ocarina of time
         splatoon-spr-recomp
+        libdecor # for splatoon
         
 #         deadlock-mod-manager # these 2 break things bc no certain updates after upstream changes. dont use them anyway so whatever for now
 #         gale #

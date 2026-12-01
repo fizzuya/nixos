@@ -18,9 +18,7 @@ in
 appimageTools.wrapType2 {
   inherit pname version src;
 
-  extraPkgs = pkgs: (appimageTools.defaultFhsEnvArgs.multiPkgs pkgs) ++ (with pkgs; [
-    
-  ]);
+  extraPkgs = pkgs: (appimageTools.defaultFhsEnvArgs.multiPkgs pkgs) ++ (with pkgs; [ libdecor ]);
     extraInstallCommands = ''
         # installing the thing
         install -m 444 -D ${appimageContents}/*.desktop $out/share/applications/${pname}.desktop
