@@ -23,6 +23,10 @@
         coreutils
         nodejs
 
+        # for formatting usbs
+        exfatprogs
+        kdePackages.partitionmanager
+
         gnugrep
         pciutils # pci devices database type shit idk sth along the lines
         lshw
