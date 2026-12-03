@@ -15,6 +15,7 @@
         ./utils.nix
 
         ./ai-slop
+        ./virtualisation
         ./browser
         ./discord
         ./steam
