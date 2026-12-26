@@ -77,7 +77,7 @@ in
         };
 
         environment.systemPackages = with pkgs; [
-            nvtopPackages.nvidia
+            nvtop
             mesa
             vulkan-loader
             vulkan-tools
@@ -99,8 +99,6 @@ in
         hardware.nvidia = {
             # wayland stuff
             modesetting.enable = true;
-            # sleep stuff i think
-            nvidiaPersistenced = true;
 
             # open source or no
             open = false;
@@ -111,6 +109,10 @@ in
             powerManagement.enable = true;      # Enable NVIDIA suspend/hibernate hooks (nvidia-suspend.service, etc.)
             powerManagement.finegrained = if (config.mySystem.nvidia-primeconfig == "offload") then true else false;
 
+            # keeps the NVIDIA GPU initialized and awake at all times, prevents fine-grained power management from letting the dGPU sleep when idle
+            nvidiaPersistenced = if (config.mySystem.nvidia-primeconfig == "offload") then false else true;
+
+
             nvidiaSettings = true;
 
             # driver package
@@ -120,7 +122,7 @@ in
 
 
         # force kernel to load modesetting arguments early in the boot cycle
-        boot.initrd.kernelModules = [ "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
+        boot.initrd.kernelModules = [ "amdgpu" "nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm" ];
         boot.kernelParams = [
             "mem_sleep_default=deep"
             # (Optional) Prevent spurious wake-ups from EC (uncomment if you have immediate wake issues)
@@ -132,7 +134,8 @@ in
             "nvidia-drm.fbdev=1" # for KDE Plasma Wayland integration but honestly no clue lmao
 
             # for cachyos kernel compatibility its supposed to be 0 but idfk
-            "nvidia.NVreg_EnableGpuFirmware=1"
+            # occasionally causes brief display stutters, compositor hangs if 1 
+            "nvidia.NVreg_EnableGpuFirmware=0"
         ];
 
         # (Optional) Workaround for systemd user session freeze hang:
