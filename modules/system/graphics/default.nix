@@ -77,7 +77,7 @@ in
         };
 
         environment.systemPackages = with pkgs; [
-            nvtop
+            nvtopPackages.nvidia 
             mesa
             vulkan-loader
             vulkan-tools
