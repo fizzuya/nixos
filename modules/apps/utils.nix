@@ -16,14 +16,12 @@
             ]
         ))
         gcc # The GNU Compiler Collection includes compiler front ends for C, C++, Objective-C, Fortran, OpenMP for C/C++/Fortran, and Ada, as well as libraries for these languages (libstdc++, libgomp,…).
-
+        pkgsCross.mingw32.buildPackages.gcc # i needed these for something specific but don't remember what it was. maybe not needed. not gonna bother checking. maybe i was trying to make spore work?
+        pkgsCross.mingwW64.buildPackages.gcc
         gnumake
         dotnetCorePackages.sdk_10_0-bin # to run vintagestory natively in lutris
         coreutils
         nodejs
-
-        # pkgsCross.mingw32.buildPackages.gcc # i needed these for something specific but don't remember what it was. maybe not needed. not gonna bother checking. maybe i was trying to make spore work?
-        # pkgsCross.mingwW64.buildPackages.gcc # replaced by other packages. turning off cuz i'm not sure i even need them
 
         # for formatting usbs
         exfatprogs
