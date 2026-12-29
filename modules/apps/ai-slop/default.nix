@@ -3,8 +3,8 @@
 {
     imports = [
         # ./ollama
-        ./claude
-        ./opencode
-        ./lmstudio
+        # ./claude
+        # ./opencode
+        # ./lmstudio
     ];
 }
