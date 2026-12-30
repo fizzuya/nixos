@@ -3,9 +3,9 @@
 
     inputs = {
         # default NixOS unstable branch
-        nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+        nixpkgs.url = "github:nixos/nixpkgs/master";
 
-        chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
+        chaotic.url = "github:chaotic-cx/nyx/main";
         systems.url = "github:nix-systems/default";
 
         nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel";
